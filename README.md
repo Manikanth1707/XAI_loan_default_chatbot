@@ -57,4 +57,4 @@ streamlit run loan_chatbot_app.py
 
 ## License
 
-MIT License (or specify your license)"# XAI_loan_default_chatbot" 
+MIT License "# XAI_loan_default_chatbot" 
