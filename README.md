@@ -1,60 +1,108 @@
 # Loan Default Prediction Chatbot
 
-A Streamlit-based web application that predicts loan default risk using a trained machine learning model. Users can input loan applicant details and receive predictions along with SHAP-based feature explanations.
+A **Streamlit-based web application** that predicts loan default risk using a trained machine learning model. Users can input applicant details and receive predictions along with **SHAP-based explainable AI (XAI) feature insights** for model transparency.
 
-## Features
+---
 
-- Interactive UI for entering applicant details
-- Predicts loan default risk using a pre-trained model
-- Displays probability of default
-- Visualizes feature contributions using SHAP
+## ✨ Features
 
-## Project Structure
-loan_default_chatbot/                 
-│
-├── loan_chatbot_app.py             
-├── loan_default_model.pkl           
-├── model_features.pkl               
-├── Loan_Default.csv                 
-├── requirements.txt                 
-│
-└── encoders/                       
- containing label encoders
-    ├── education_encoder.pkl
-    ├── employment_encoder.pkl
-    ├── loan_purpose_encoder.pkl
-    └── marital_encoder.pkl
+- **Interactive UI:** Simple and intuitive web interface for entering applicant details.  
+- **Loan Default Prediction:** Leverages a pre-trained machine learning model to assess default risk.  
+- **Probability Estimates:** Displays the probability of default for informed decision-making.  
+- **Explainable AI (XAI):** SHAP-based feature contribution visualization for transparent predictions.  
+- **Preprocessing Support:** Categorical variables handled via pre-trained label encoders.  
 
-## Requirements
+---
 
-See [`requirements.txt`](requirements.txt).
+## 📂 Project Structure
 
-## Setup
+```
+.
+├── .gitignore                        # Git ignore configuration
+├── loan_chatbot_app.py               # Main Streamlit application
+├── loan_default_model.pkl            # Trained ML model (pickle)
+├── model_features.pkl                # Model feature list (pickle)
+├── Loan_Default.csv                  # (Optional) Reference dataset
+├── requirements.txt                  # Python dependencies
+├── encoders/                         # Label encoder directory
+│   ├── education_encoder.pkl
+│   ├── employment_encoder.pkl
+│   ├── loan_purpose_encoder.pkl
+│   └── marital_encoder.pkl
+├── README.md                         # Project documentation
+└── docs/                             # (Optional) Additional docs
+    └── XAI_Loan_Default_Chatbot.md   # Detailed documentation
+```
 
-1. Clone the repository:
-    ```sh
-    git clone <your-repo-url>
-    cd <repo-folder>
-    ```
+---
 
-2. Install dependencies:
-    ```sh
-    pip install -r requirements.txt
-    ```
+## ⚙️ Requirements
 
-3. Ensure the following files are present:
-    - `loan_default_model.pkl` (trained model)
-    - `model_features.pkl` (list of model features)
-    - `encoders/` directory with encoder files
-    - `Loan_Default.csv` (optional, for reference)
+See [requirements.txt](requirements.txt) for dependencies.
 
-## Usage
+**Core libraries include:**
+- `streamlit`  
+- `pandas`  
+- `scikit-learn`  
+- `matplotlib`  
+- `shap`  
+- `joblib`  
 
-Run the Streamlit app:
-```sh
+---
+
+## 🚀 Setup
+
+1. **Clone the repository**
+   ```bash
+   git clone <your-repo-url>
+   cd <repo-folder>
+   ```
+
+2. **Create a virtual environment (recommended)**
+   ```bash
+   python -m venv venv
+   source venv/bin/activate      # Mac/Linux
+   venv\Scripts\activate         # Windows
+   ```
+
+3. **Install dependencies**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. **Ensure the following files exist**
+   - `loan_default_model.pkl`  
+   - `model_features.pkl`  
+   - `encoders/` directory containing:  
+     - `education_encoder.pkl`  
+     - `employment_encoder.pkl`  
+     - `loan_purpose_encoder.pkl`  
+     - `marital_encoder.pkl`  
+   - `Loan_Default.csv` *(optional, for reference/training)*  
+
+---
+
+## ▶️ Usage
+
+Run the Streamlit app locally:
+```bash
 streamlit run loan_chatbot_app.py
 ```
 
-## License
+Then open the link provided in the terminal (e.g., `http://localhost:8501`) in your browser.  
+Fill in applicant details to receive a **loan default prediction** along with **SHAP feature explanations**.
 
-MIT License "# XAI_loan_default_chatbot" 
+---
+
+## 📝 Notes
+
+- `.gitignore` excludes the `venv/` folder and other unnecessary files from version control.  
+- `Loan_Default.csv` is optional and useful for retraining/testing.  
+- Documentation beyond this README is available in the `docs/` folder.  
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.  
+📌 Author: Manikanth Banka 
